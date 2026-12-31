@@ -1,0 +1,24 @@
+FTCE Europa | Condizioni di utilizzo personale • versione 1.0.1
+Copyright 2026 • Autori di FTCE
+
+Per i materiali originali FTCE sui quali gli autori detengono i diritti,
+è consentito scaricare, installare, usare e modificare gratuitamente il
+software per uso personale e non commerciale e conservarne copie di backup.
+Per condividere il progetto usa il collegamento alla release ufficiale.
+La rivendita, la ripubblicazione dei file e la distribuzione di versioni
+modificate richiedono il permesso scritto dei rispettivi titolari.
+
+Queste condizioni non attribuiscono diritti su Football Manager, marchi,
+dati, contenuti o componenti di terzi. Restano valide le rispettive licenze
+e i diritti inderogabili previsti dalla legge. FTCE è un progetto indipendente.
+Il software è fornito senza garanzie nei limiti consentiti dalla legge.
+Conserva una copia dei salvataggi prima dell'uso.
+
+Official releases / Release ufficiali
+https://github.com/francesco10289/FTCE-Europa/releases
+
+English summary
+Free personal, non-commercial use and private modifications of original FTCE
+materials are permitted. Share the official link. Resale and redistribution
+of files or modifications require written permission. Third-party rights
+and mandatory statutory rights remain unaffected. Back up your saves.
